@@ -18,7 +18,7 @@ To link against [LuaJIT](http://luajit.org) run:
 
     make USE_LUAJIT=1
 
-To build without [libunique] (which uses dbus) run:
+To build without libunique (which uses dbus) run:
 
     make USE_UNIQUE=0
 
