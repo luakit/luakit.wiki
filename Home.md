@@ -1,5 +1,3 @@
 # Luakit
 
-## Quick links
-
-[Frequently Asked Questions](wiki/Frequently-Asked-Questions)
+## TODO: finish migrating wiki from <http://redmine.luakit.org/projects/luakit/wiki>
