@@ -1,10 +1,9 @@
-
 Quickmarks
 ==========================
 
 Luakit provides an implementation of quickmarks similar to that of
 [vimperator's](http://vimperator.org/help/vimperator/marks.xhtml#quickmarks).
-[Quickmarks](Quickmarks.html) allow you to jump between defined urls
+Quickmarks allow you to jump between defined urls
 using simple shortcuts.
 
 Adding a new quickmark[¶](#Adding-a-new-quickmark)
