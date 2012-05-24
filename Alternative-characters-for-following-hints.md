@@ -97,7 +97,6 @@ just before the line:
 
        active = array[lastpos];
 
-\
 I added:
 
         if (!array[lastpos]) lastpos = 0;
