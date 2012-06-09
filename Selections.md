@@ -1,6 +1,6 @@
 ## Synopsis
 
-```
+```lua
 text = luakit.get_selection()
 text = luakit.get_selection(atom)
 luakit.set_selection(text)
