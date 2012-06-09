@@ -7,7 +7,7 @@ editing lib/follow.lua.
 
 First, add the following (mostly copied from the uzbl follower)
 somewhere at the beginning of the follow\_js object:
-
+```lua
       var charset = "jfhgkd";
       var charsetregex = new RegExp("^[" + charset + "]*$");
       function intToLabel(n, length) {
@@ -19,11 +19,13 @@ somewhere at the beginning of the follow\_js object:
           while(label.length < length) label = charset[0] + label;
           return label;
       }
+```
 
 In the first line you can set whatever character set you want.
 
 Next, in the reload\_hints function replace the following chunk:
 
+```lua
         var length = array.length;
         var start = length < 10 ? 1 : length < 100 ? 10 : 100;
         var bestposition = 37;
@@ -39,9 +41,11 @@ Next, in the reload\_hints function replace the following chunk:
           else if (!keep) {
             e.hint.textContent = start + i;
           }
+```
 
 with:
 
+```lua
         var length = array.length;
         for(var hintlength = 1; Math.pow(charset.length, hintlength) < length; hintlength++);
         var bestposition = 37;
@@ -57,9 +61,11 @@ with:
           else if (!keep) {
             e.hint.textContent = intToLabel(i, hintlength);
           }
+```
 
 and in the update\_hints function replace:
 
+```lua
         if (input) {
           input = input.toLowerCase();
         }
@@ -72,9 +78,11 @@ and in the update\_hints function replace:
           else {
             text_content = e.element.textContent.toLowerCase();
           }
+```
 
 with:
 
+```lua
         if (input) {
           input = input.toLowerCase();
           if (input.match(charsetregex)) {
@@ -85,6 +93,7 @@ with:
         for (var i=0; i<active_arr.length; i++) {
           var e = active_arr[i];
           text_content = e.hint.textContent + " " + e.element.textContent.toLowerCase();
+```
 
 Should work.
 
