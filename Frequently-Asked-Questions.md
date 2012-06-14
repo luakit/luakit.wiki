@@ -4,7 +4,9 @@
 
 In your `rc.lua` after `require "downloads"` add (or modify) the following:
 
-    downloads.default_dir = os.getenv("HOME") .. "/downloads"
+```lua
+downloads.default_dir = os.getenv("HOME") .. "/downloads"
+```
 
 ### How do I make all downloads save to my default download location without asking?
 
