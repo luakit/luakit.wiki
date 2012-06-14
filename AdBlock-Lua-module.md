@@ -15,8 +15,8 @@ You need either git (or any git GUI instrument suitable for your system) install
 * several keybindings and commands to control adblock module's behaviour
 
 ## Installation
-* Using git, you make a directory, go there in a terminal and run git clone https://github.com/Plaque-fcc/luakit-adblock/
-* Using a GUI git application, you simply create new clone of https://github.com/Plaque-fcc/luakit-adblock/ repository.
+* Using git, you make a directory, go there in a terminal and run ```git clone https://github.com/Plaque-fcc/luakit-adblock/```
+* Using a GUI git application, you simply create new clone of ```https://github.com/Plaque-fcc/luakit-adblock/``` repository.
 
 Downloading the file manually or clong it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
 
