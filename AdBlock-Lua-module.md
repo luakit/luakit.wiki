@@ -18,7 +18,7 @@ You need either git (or any git GUI instrument suitable for your system) install
 * Using git, you make a directory, go there in a terminal and run ```git clone https://github.com/Plaque-fcc/luakit-adblock/```
 * Using a GUI git application, you simply create new clone of ```https://github.com/Plaque-fcc/luakit-adblock/``` repository.
 
-Downloading the file manually or clong it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
+Downloading the file manually or cloning it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
 
 ## Configuration
 This AdBlock module loads blocking and allowing rules from files ~/.local/luakit/adblock/*.txt (normal mode) or (in simple mode) from ~/.local/luakit/easylist.txt file. The only diffrerence is that if you want to use several files of rules (at least, to update the original 'easylist.txt' and store your own rules in 'user-custom.txt'), you have to store them all in ~/.local/luakit/adblock/ directory.  
