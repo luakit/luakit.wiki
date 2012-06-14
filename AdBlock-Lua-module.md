@@ -1,4 +1,4 @@
-## Overwiev
+## Overview
 AdBlock module has been taken from [quigybo](https://github.com/quigybo/luakit/) into a dedicated repository: [AdBlock for Luakit](https://github.com/Plaque-fcc/luakit-adblock/).  
 Written in Lua, it works like the original AdBlock Plus, but does not hide the elements blocked.  
 Some grains of code were taken from the ```bookmarks.lua``` which provides the Bookmarks page, and now AdBlock for luakit can show its own infopage styled like the Bookmarks page.
