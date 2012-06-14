@@ -28,7 +28,7 @@ Once you've obtained and installed adblock.lua and any rules-containing standard
 The infopage can be reached via hitting ```ga``` or ```gA``` (navigate to luakit://adblock/ in the current tab or open a new one, accordingly).  
 You should see if AdBlock is enabled or disabled; to enable use ```:adblock-enable```, to disable use ```:adblock-disable``` or their acronyms: ```:abe``` and ```:abd```. By default, every file not yet registered will be DISABLED, so you'll need to enable it explicitly.  
 Also, you may see which mode AdBlock is in: is it **simple** or **normal** mode.  
-**Normal mode** is when there is ~/.local/luakit/adblock/ directory, and there is any *.txt file supposed to be rules list.  
+**Normal mode** is when there is ~/.local/luakit/adblock/ directory, and there is any '*.txt' file supposed to be rules list.  
 **Simple mode** is otherwise, and there must be ~/.local/luakit/easylist.txt file.  
 In all modes AdBlock should say how many blacklisting/whitelisting rules it has loaded, so you can roughly estimate how safe are you ads-protected.
 
