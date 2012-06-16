@@ -36,10 +36,10 @@ When in normal mode, you may see every rules files found and which of them are e
 In normal mode, there also will be shown how many whitelisting/blacklisting rules each enabled file contains in "(bNNN/wNNN)" format.  
 
 ## What else?
-You can discover all commands used by the module typing ```:ad``` and pressing the Tab key to scroll thru all of them. For instance, among the variants you'll find ```:adblock-reload``` whick reloads all the rules and have its acronym shortcut: ```:abr```.  
+You can discover all commands used by the module typing ```:ad``` and pressing the Tab key to scroll thru all of them. For instance, among the variants you'll find ```:adblock-reload``` which reloads all the rules and have its acronym shortcut: ```:abr```.  
 You can find ~/.local/luakit/adblock/subscriptions file where AdBlock stores its configuration related to the files found in the lists directory.  
 Coming soon:
 * slight modification to enable more flexible first-time setup and list subscription
 * loading (and update on demand) adblock files by their URIs.
 
-The module development is still in its development stage. Your feedback like bugreports and features proposal will be greatly appreciated.
+The module is still in its development stage. Your feedback like bugreports and features proposal will be greatly appreciated.
