@@ -43,3 +43,5 @@ Coming soon:
 * loading (and update on demand) adblock files by their URIs.
 
 The module is still in its development stage. Your feedback like bugreports and features proposal will be greatly appreciated.
+
+[Report a bug](https://github.com/Plaque-fcc/luakit-adblock/issues)
