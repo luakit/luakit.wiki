@@ -8,7 +8,7 @@ Important! Before use, read [this](http://luakit.org/issues/137)
 ## Installation
 
 Run the following command in your terminal:
-    cd ~/.local/share/luakit/ && svn checkout http://adblock.googlecode.com/svn/trunk/ adblock-read-only
+    `cd ~/.local/share/luakit/ && svn checkout http://adblock.googlecode.com/svn/trunk/ adblock-read-only`
 
 Open the `~/.config/luakit/globals.lua` in any text editor and find list "domain_props". Add the path to the css-file in the block with the "all" key, to apply it to all sites:
 
