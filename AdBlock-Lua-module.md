@@ -1,3 +1,4 @@
+[Русскоязычная версия](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module-(ru))
 ## Overview
 AdBlock module has been taken from [quigybo](https://github.com/quigybo/luakit/) into a dedicated repository: [AdBlock for Luakit](https://github.com/Plaque-fcc/luakit-adblock/). Also available in [luakit-plugins](https://github.com/mason-larobina/luakit-plugins/) set.  
 Written in Lua, it works like the original AdBlock Plus, but does not hide the elements blocked.  
