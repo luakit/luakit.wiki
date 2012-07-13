@@ -11,14 +11,14 @@ You need either git (or any git GUI instrument suitable for your system) install
 * allow specific content to be loaded if occur false-positive matches: simply add whitelisting rules formed by "@@" and the pattern to allow;
 * use multiple separate rule-containing files when subscribed to several AdBlock lists and want to update the rules files and store custom rules in a separate file (like user-custom.txt)
 * easily disable/enable any rules file, disable/enable the whole filtering module or reload all enabled files' rules on the fly without browser restart
-* bookmarks-style internal information page [luakit://adblock/](luakit://adblock/) to check out module and rules' state
+* bookmarks-style internal information page luakit://adblock/ to check out module and rules' state
 * several keybindings and commands to control adblock module's behaviour
 
 ## Installation
 * Using git, you make a directory, go there in a terminal and run ```git clone https://github.com/Plaque-fcc/luakit-adblock/```
 * Using a GUI git application, you simply create new clone of ```https://github.com/Plaque-fcc/luakit-adblock/``` repository.
 
-* In your ```~/.config/luakit/rc.lua``` file you may want to add ```require "adblock"``` to enable AdBlock and ```require "adblock_chrome"``` to enable [AdBlock chrome page](luakit://adblock/) like [bookmarks](luakit://bookmarks/) and [downloads](luakit://downloads/) have.
+* In your ```~/.config/luakit/rc.lua``` file you may want to add ```require "adblock"``` to enable AdBlock and ```require "adblock_chrome"``` to enable AdBlock chrome page luakit://adblock/ like [bookmarks](luakit://bookmarks/) and [downloads](luakit://downloads/) have.
 
 Downloading the file manually or cloning it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
 
