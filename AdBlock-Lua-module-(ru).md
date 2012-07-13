@@ -1,4 +1,4 @@
-[English](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module)
+[English version](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module)
 ## О расширении
 Модуль AdBlock был заимствован у [quigybo](https://github.com/quigybo/luakit/) и вынесен в отдельный репозиторий: [AdBlock для Luakit](https://github.com/Plaque-fcc/luakit-adblock/). Также включён в набор [luakit-plugins](https://github.com/mason-larobina/luakit-plugins/).  
 Будучи написанным на Lua, работает по аналогии с расширением AdBlock Plus для других браузеров, но пока не скрывает заблокированные элементы.  
