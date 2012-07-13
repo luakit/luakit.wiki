@@ -18,16 +18,16 @@ You need either git (or any git GUI instrument suitable for your system) install
 * Using git, you make a directory, go there in a terminal and run ```git clone https://github.com/Plaque-fcc/luakit-adblock/```
 * Using a GUI git application, you simply create new clone of ```https://github.com/Plaque-fcc/luakit-adblock/``` repository.
 
-* In your ```~/.config/luakit/rc.lua``` file you may want to add ```require "adblock"``` to enable AdBlock and ```require "adblock_chrome"``` to enable AdBlock chrome page luakit://adblock/ like [bookmarks](luakit://bookmarks/) and [downloads](luakit://downloads/) have.
+* In your ```~/.config/luakit/rc.lua``` file you may want to add ```require "adblock"``` to enable AdBlock and ```require "adblock_chrome"``` to enable AdBlock chrome page luakit://adblock/ like bookmarks luakit://bookmarks/ and downloads luakit://downloads/ have.
 
 Downloading the file manually or cloning it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
 
 ## Configuration
 This AdBlock module loads blocking and allowing rules from files ~/.local/luakit/adblock/*.txt (normal mode) or (in simple mode) from ~/.local/luakit/easylist.txt file. The only diffrerence is that if you want to use several files of rules (at least, to update the original 'easylist.txt' and store your own rules in 'user-custom.txt'), you have to store them all in ~/.local/luakit/adblock/ directory.  
-Once you've obtained and installed adblock.lua and any rules-containing standard AdBlock files (easylist.txt can be downloaded and installed by running adblock-update.sh script provided by the git repository above), you should (re-)start your luakit and visit [luakit://adblock/](luakit://adblock/) internal information page for further configuration.
+Once you've obtained and installed adblock.lua and any rules-containing standard AdBlock files (easylist.txt can be downloaded and installed by running adblock-update.sh script provided by the git repository above), you should (re-)start your luakit and visit luakit://adblock/ internal information page for further configuration.
 
 ## Internal infopage
-The infopage can be reached via hitting ```ga``` or ```gA``` (navigate to [luakit://adblock/](luakit://adblock/) in the current tab or open a new one, accordingly).  
+The infopage can be reached via hitting ```ga``` or ```gA``` (navigate to luakit://adblock/ in the current tab or open a new one, accordingly).  
 You should see if AdBlock is enabled or disabled; to enable use ```:adblock-enable```, to disable use ```:adblock-disable``` or their acronyms: ```:abe``` and ```:abd```. By default, every file not yet registered will be DISABLED, so you'll need to enable it explicitly.  
 Also, you may see which mode AdBlock is in: is it **simple** or **normal** mode.  
 **Normal mode** is when there is ~/.local/luakit/adblock/ directory, and there is any \*.txt file supposed to be rules list.  
