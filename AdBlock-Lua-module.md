@@ -5,7 +5,10 @@ Written in Lua, it works like the original AdBlock Plus, but does not hide the e
 Some grains of code were taken from the ```bookmarks.lua``` which provides the Bookmarks page, and now AdBlock for luakit can show its own infopage styled like the Bookmarks page.
 
 ## Requirements
-You need either git (or any git GUI instrument suitable for your system) installed or to visit the project page and download [adblock.lua](https://github.com/Plaque-fcc/luakit-adblock/raw/master/adblock.lua) yourself.
+You need either git (or any git GUI instrument suitable for your system) installed or to visit the project page and download files
+* [adblock.lua](https://github.com/Plaque-fcc/luakit-adblock/raw/master/adblock.lua)
+* [adblock_chrome.lua](https://github.com/Plaque-fcc/luakit-adblock/raw/master/adblock_chrome.lua)
+yourself.
 
 ## Capabilities
 * prevent ads from loading if their URIs match blocking rules;
@@ -25,7 +28,7 @@ Downloading the file manually or cloning it from git, you put file adblock.lua i
 
 ## Configuration
 This AdBlock module loads blocking and allowing rules from files ~/.local/luakit/adblock/*.txt (normal mode) or (in simple mode) from ~/.local/luakit/easylist.txt file. The only diffrerence is that if you want to use several files of rules (at least, to update the original 'easylist.txt' and store your own rules in 'user-custom.txt'), you have to store them all in ~/.local/luakit/adblock/ directory.  
-Once you've obtained and installed adblock.lua and any rules-containing standard AdBlock files (easylist.txt can be downloaded and installed by running adblock-update.sh script provided by the git repository above), you should (re-)start your luakit and visit luakit://adblock/ internal information page for further configuration.
+Once you've obtained and installed adblock.lua and any rules-containing standard AdBlock files (easylist.txt can be downloaded and installed by running adblock-update.sh script provided by the git repository above), you should (re-)start your luakit and (having installed adblock_chrome) visit luakit://adblock/ internal information page for further configuration.
 
 ## Internal infopage
 The infopage can be reached via hitting ```ga``` or ```gA``` (navigate to luakit://adblock/ in the current tab or open a new one, accordingly).  
