@@ -1,3 +1,4 @@
+[Русскоязычная версия](Frequently Asked Questions (ru\))
 ## Downloads
 
 ### How do I change the default download location?
