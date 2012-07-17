@@ -14,7 +14,7 @@
 - [Adblock (средствами CSS)](https://github.com/mason-larobina/luakit/wiki/Adblock)
 - [AdBlock (средствами Lua)](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module-(ru\))
 - [Разметка режима follow другими наборами символов](https://github.com/mason-larobina/luakit/wiki/Alternative-characters-for-following-hints)
-- [Ководство Новичка](https://github.com/mason-larobina/luakit/wiki/Beginner-Guide)
+- [Ководство для Новичка](https://github.com/mason-larobina/luakit/wiki/Beginner-Guide-(ru\))
 - [Посмотр истории](https://github.com/mason-larobina/luakit/wiki/Browsing-history)
 - [Настройка](https://github.com/mason-larobina/luakit/wiki/Configuration)
 - [Обработка дополнительных схем (URI Scheme)](https://github.com/mason-larobina/luakit/wiki/Custom-Scheme-Handlers)
