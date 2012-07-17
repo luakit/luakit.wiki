@@ -34,7 +34,7 @@
 ## Собственные JavaScript-врезки (a.k.a. userscripts)
 
 - [Userscripts](https://github.com/mason-larobina/luakit/wiki/Userscripts)
-- Примеры врезок на JavaScript для luakit : [Scripts](https://github.com/mason-larobina/luakit/wiki/Scripts)
+- Примеры врезок на JavaScript для luakit: [Scripts](https://github.com/mason-larobina/luakit/wiki/Scripts)
 
 ## Недостающее
 Наверняка найдутся статьи, которые до сих пор перенесены с [прежней wiki](http://redmine.luakit.org/projects/luakit/wiki) сюда ещё не были или же не были переведены. Найдя такую статью, Вы можете помочь и доделать начатое.
