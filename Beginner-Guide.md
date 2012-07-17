@@ -1,4 +1,4 @@
-
+[Русскоязычная версия](Beginner Guide (ru\))
 Beginner Guide[¶](#Beginner-Guide)
 ==================================
 
