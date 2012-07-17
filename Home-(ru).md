@@ -1,4 +1,4 @@
-[English version](Home)
+[English version](wiki/Home)
 # Wiki сообщества Luakit
 
 Здесь собраны материалы по Lua API браузерного фреймворка Luakit, чтобы облегчить жизнь при настройке и разработке.
