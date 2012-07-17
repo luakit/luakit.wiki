@@ -1,3 +1,4 @@
+[Русскоязычная версия](Home-(ru\))
 # Luakit Community Wiki
 
 Here you will find tips and information on the luakit Lua API to make your configuration and development easier.
