@@ -1,4 +1,4 @@
-
+[English version](Beginner Guide)
 Ководство Начинающего[¶](#Beginner-Guide)
 ==================================
 
