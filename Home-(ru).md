@@ -5,14 +5,14 @@
 
 ## Часто задаваемые вопросы (FAQ)
 
-Прежде, чем задавать вопрос через список рассылки и в канале IRC, прочтите, пожалуйста, [страницу FAQ](https://github.com/mason-larobina/luakit/wiki/Frequently-Asked-Questions).
+Прежде, чем задавать вопрос через список рассылки или в канале IRC, прочтите, пожалуйста, [страницу FAQ](https://github.com/mason-larobina/luakit/wiki/Frequently-Asked-Questions).
 
 ## Вопросы по настройке
 
 Начните работу с luakit, прочитав общие советы в разделе [Настройка](https://github.com/mason-larobina/luakit/wiki/Configuration).
 
 - [Adblock (средствами CSS)](https://github.com/mason-larobina/luakit/wiki/Adblock)
-- [AdBlock (средства Lua)](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module)
+- [AdBlock (средствами Lua)](https://github.com/mason-larobina/luakit/wiki/AdBlock-Lua-module-(ru\))
 - [Разметка режима follow другими наборами символов](https://github.com/mason-larobina/luakit/wiki/Alternative-characters-for-following-hints)
 - [Ководство Новичка](https://github.com/mason-larobina/luakit/wiki/Beginner-Guide)
 - [Посмотр истории](https://github.com/mason-larobina/luakit/wiki/Browsing-history)
