@@ -1,5 +1,7 @@
 ## Synopsis
 
+NOTE: The following is obsolete, following the API change described [here](http://mason-larobina.github.com/luakit/news/luakit-2012.03.25.html): "Replaced luakit.{set,get}_selection functions with .selection table with settable/gettable .primary .secondary .selection properties. Clearing selections is simple with luakit.selection.primary = nil."
+
 ```lua
 text = luakit.get_selection()
 text = luakit.get_selection(atom)
