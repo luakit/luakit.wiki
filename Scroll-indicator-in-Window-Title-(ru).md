@@ -1,4 +1,4 @@
-[English version](Scroll indicator in windows title)
+[English version](Scroll indicator in Window Title)
 # Индикатор прокрутки в заголовке окна
 
 Для экономии места на экране строку состояния и адреса можно скрывать (см. [Скрыть строку состояния](Hiding the Statusbar)), но при этом не видно индикатора прокрутки страницы. В таком случае можно вынести его в заголовок окна.
