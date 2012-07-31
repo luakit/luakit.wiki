@@ -1,6 +1,4 @@
 [Русскоязычная версия](Configuration (ru\))
-Configuration
-================================
 
 luakit's configuration is spread across several files loaded from several
 different directories.
