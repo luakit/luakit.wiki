@@ -1,4 +1,4 @@
-[Русскоязычная версия](Configuration \(ru\))
+[Русскоязычная версия](Configuration (ru\))
 Configuration
 ================================
 
