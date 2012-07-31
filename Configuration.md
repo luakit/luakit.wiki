@@ -1,7 +1,8 @@
-Configuration[¶](#Configuration)
+[Русскоязычная версия](Configuration \(ru\))
+Configuration
 ================================
 
-luakits configuration is spread across several files loaded from several
+luakit's configuration is spread across several files loaded from several
 different directories.
 
 By default, luakit will search the following folders (in that order) for
@@ -14,17 +15,17 @@ any Lua files:
 -   your luakit install path's lib directory, e.g.
     `/usr/share/luakit/lib`
 
-Config Files[¶](#Config-Files)
+Config Files
 ------------------------------
 
-luakits main configuration file is called `rc.lua`. It is invoked first
+luakit's main configuration file is called `rc.lua`. It is invoked first
 and will `require` all other configuration files.  
 You can easily adjust most behaviour of luakit by copying the
 system-wide `rc.lua` to your user config folder and changing options in
 between the different `require` invocations. This saves you the trouble
 of keeping copies of all config files in your user config folder.
 
-### config folder[¶](#config-folder)
+### config folder
 
 The files in this folder are core luakit files that set up the basic
 looks and behaviour of luakit.
@@ -36,17 +37,18 @@ looks and behaviour of luakit.
 -   **theme.lua** contains color theme definitions
 -   **webview.lua** sets up any new webview (that's webkits browsing
     windows)
--   **window.lua** sets up any now luakit window
+-   **window.lua** sets up any new luakit window
 
-### lib folder[¶](#lib-folder)
+### lib folder
 
 The contents of this folder vary from time to time as new optional
 libraries are added and old ones removed. Here is a list of some
 important ones:
 
+-   **bookmarks\_chrome.lua** adds the chrome://bookmarks page
 -   **bookmarks.lua** adds bookmarks to luakit
 -   **chrome.lua** helper library for chrome:// pages (e.g. bookmarks,
-    downloads)
+    downloads, history)
 -   **cmdhist.lua** adds history to the command mode
 -   **completion.lua** adds command completion to command mode
 -   **cookies.lua** adds support for cookies
@@ -72,4 +74,4 @@ important ones:
     tab
 -   **taborder.lua** orders your tabs more nicely
 -   **undoclose.lua** lets you reopen closed tabs
--   **userscripts.lua** adds support for [Userscripts](Userscripts.html)
+-   **userscripts.lua** adds support for [Userscripts](Userscripts)
