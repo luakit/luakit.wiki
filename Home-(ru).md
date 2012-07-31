@@ -17,7 +17,7 @@ _Пояснение: термин «браузерный фреймворк» о
 - [Разметка режима follow другими наборами символов](Alternative characters for following hints)
 - [Ководство для Новичка](Beginner Guide (ru\))
 - [Посмотр истории](Browsing history)
-- [Настройка](Configuration)
+- [Настройка](Configuration (ru\))
 - [Обработка дополнительных схем (URI Scheme)](Custom SchemeHandlers)
 - [Интеграция с Emacs](Emacs Integration)
 - [Использование внешнего редактора](External editor)
