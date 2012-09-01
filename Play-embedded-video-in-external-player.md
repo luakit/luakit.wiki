@@ -3,7 +3,7 @@
 Add the following bind to config/binds.lua:
 
     key({}, "v", function (w) 
-        local view = w:get_current()
+        local view = w.view
         local uri = view.hovered_uri or view.uri
         if uri then
             luakit.spawn(string.format("urxvt -e cclive -f best --filename-format '%%t.%%s' "
