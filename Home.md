@@ -35,6 +35,3 @@ If you are new to luakit, start by reading the general hints on [Configuration](
 
 - [Userscripts](https://github.com/mason-larobina/luakit/wiki/Userscripts)
 - Some JavaScript luakit extensions: [Scripts](https://github.com/mason-larobina/luakit/wiki/Scripts)
-
-## Older articles
-There might be some articles which haven't been migrated from the [old wiki](http://redmine.luakit.org/projects/luakit/wiki) page. Incase you find one please migrate it.
