@@ -1,30 +1,30 @@
-## Synopsis
-
-NOTE: The following is obsolete, following the API change described [here](http://mason-larobina.github.com/luakit/news/luakit-2012.03.25.html): "Replaced luakit.{set,get}_selection functions with .selection table with settable/gettable .primary .secondary .selection properties. Clearing selections is simple with luakit.selection.primary = nil."
-
-```lua
-text = luakit.get_selection()
-text = luakit.get_selection(atom)
-luakit.set_selection(text)
-luakit.set_selection(atom, text)
-```
-
 ## Description
 
-Functions that copies data to and from X window clipboards.
+Variables that represent the different X window clipboards. There are 3 forms:
 
-## Arguments
+- primary - it is what most traditional X window programs use
+- secondary - the secondary selection
+- clipboard - the clipboard (it is what most program use for Ctrl+C/Ctrl+X/Ctrl+V operations)
 
-atom is the name of X window atom. In other words it specifies which clipboard should be used. Only three atoms are supported:
-- "primary" - it is what most traditional X window programs use
-- "secondary" - secondary selection
-- "clipboard" - the clipboard (it is what most program use for Ctrl+C/Ctrl+X/Ctrl+V operations)
+## Examples
 
-In fact luakit checks only the first character of atom string, so luakit.get_selection("clipboard") can be abbreviated to luakit.get_selection("c"). If no atom specified, "primary" is used.
+Getting text:
+```lua
+text = luakit.selection.primary
+text = luakit.selection.secondary
+text = luakit.selection.clipboard
+```
 
-text is a string to be coipied to clipboard.
+Setting text:
+```lua
+luakit.selection.primary = "123"
+luakit.selection.secondary = "123"
+luakit.selection.clipboard = "123"
+```
 
-## Return value
-`luakit.get_selection()` returns a string - a content of the given clipboard.
-
-`luakit.set_selection()` does not return anything.
+Emptying selections:
+```lua
+luakit.selection.primary = nil
+luakit.selection.secondary = nil
+luakit.selection.clipboard = nil
+```
