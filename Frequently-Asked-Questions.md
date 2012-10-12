@@ -45,12 +45,12 @@ end
 
 ## Styling
 
+A number of page styling tweaks can be made by adding additional page initialization functions. These are placed in the `rc.lua` file. They must be after `require "webview"`, but before the block where the window or tab creation call is made. This happens near the end of the file, right after the comment `End user script loading`. This means that you *cannot* just add these functions to the end of the file, if you do so they will not be executed.
+
 ### I'm using a dark theme how do I stop the white flash during the loading of a page?
 
 This is easily done by setting the `webview.transparent` property so that the
 GTK window background style of your current theme will show through.
-
-In your `rc.lua` after `require "webview"` add the following:
 
 ```lua
 webview.init_funcs.set_win_trans = function (view, w)
@@ -58,11 +58,21 @@ webview.init_funcs.set_win_trans = function (view, w)
 end
 ```
 
+### How do I change the default zoom level?
+
+The following init function will set the zoom level property to 1.5 for a 50% zoom.
+
+```lua
+webview.init_funcs.set_default_zoom = function (view, w)
+  view.full_content_zoom = true -- optional
+  view.zoom_level = 1.5 -- a 50% zoom
+end
+```
+
 ### How do I set a custom `about:blank` page?
 
 You can do this easily by watching the `"navigation-request"` webview signal
-for navigation to specific addresses (in this case `"about:blank"`).  In your
-`rc.lua` after `require "webview"` add (or modify) the following:
+for navigation to specific addresses (in this case `"about:blank"`).
 
 ```lua
 webview.init_funcs.set_dark_about_blank = function (view, w)
