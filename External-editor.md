@@ -33,7 +33,7 @@ most sense:
                 s = string.format("%q", s):sub(2, -2)
                 -- lua escaped newlines (slash+newline) into js newlines (slash+n)
                 s = s:gsub("\\\n", "\\n")
-                w:eval_js(string.format([=[
+                w.view:eval_js(string.format([=[
                     var e = document.getElementsByClassName('%s');
                     if(1 == e.length && e[0].disabled){
                         e[0].focus();
@@ -44,7 +44,7 @@ most sense:
                 ]=], marker, s, marker))
             end
 
-            local s = w:eval_js(string.format([=[
+            local s = w.view:eval_js(string.format([=[
                 var e = document.activeElement;
                 if(e && (e.tagName && 'TEXTAREA' == e.tagName || e.type && 'text' == e.type)){
                     var s = e.value;
@@ -74,7 +74,7 @@ to go about it. This is how I did it.
 Added this to config/binds.lua:
 
         key({"Control"},  "e",       function (w)
-            local s = w:eval_js("document.activeElement.value")
+            local s = w.view:eval_js("document.activeElement.value")
 
             local n = "some/dir/" .. os.time()
             local f = io.open(n, "w")
@@ -93,7 +93,7 @@ Added this to config/binds.lua:
             s = string.format("%q", s):sub(2, -2)
             -- lua escaped newlines (slash+newline) into js newlines (slash+n)
             s = s:gsub("\\\n", "\\n")
-            w:eval_js("document.activeElement.value = '" .. s .. "'")
+            w.view:eval_js("document.activeElement.value = '" .. s .. "'")
         end),
 
 So now, when a text field is focused I can hit ctrl-e to do the
