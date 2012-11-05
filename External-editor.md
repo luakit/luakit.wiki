@@ -109,4 +109,4 @@ following:
     string.format (as per Mason's advice -
     [http://luakit.org/issues/97\#change-193](http://luakit.org/issues/97#change-193))
 
-Still somewhat convoluted, I agree, but works.
+Still somewhat convoluted, I agree, but works.  Note that this won't work if you have a terminal emulator that returns immediately when called.  This will cause your text field to stay empty, as you will not have had a chance to write anything.
