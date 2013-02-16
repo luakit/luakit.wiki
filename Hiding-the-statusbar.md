@@ -12,7 +12,7 @@ key({},          "t",           function (w)
 end),
 ```
 
-As a bonus, I automatically show the bar whenever a page starts loading, and hide it when it finishes. This takes place in the update_progress function, in config/window.lua, like so:
+As a bonus, I automatically show the bar whenever a page starts loading, and hide it when it finishes. This takes place in the `update_progress` function, in `config/window.lua`, like so:
 
 ```lua
     if not view:loading() or p == 1 then
@@ -28,7 +28,7 @@ As a bonus, I automatically show the bar whenever a page starts loading, and hid
 
 The only thing really important on the statusbar, for me, is the scroll indicator. So I moved it to the window title. See [[Scroll Indicator in Window Title]].
 
-If you like to see the url of a link when you have your mouse on, you can make the status bar appear just when you hover a link. In the config/webview.lua, change your link_hover_display function by:
+If you like to see the url of a link when you have your mouse on, you can make the status bar appear just when you hover a link. In the `config/webview.lua`, change your `link_hover_display` function by:
 
 ```lua
     link_hover_display = function (view, w)
