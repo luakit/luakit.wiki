@@ -6,6 +6,10 @@ Follow mode on Duckduckgo:
 
 ![Luakit follow mode](http://i.imgur.com/8BSJ1sI.png)
 
+Help:
+
+![Luakit help](http://i.imgur.com/1yiUctx.png)
+
 History:
 
 ![Luakit history manager](http://i.imgur.com/c7pOhyp.png)
