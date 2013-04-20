@@ -8,4 +8,4 @@ Bookmarks:
 
 Searching on Duckduckgo:
 
-![Luakit bookmarks manager](http://downloads.yorickpeterse.com/images/luakit/luakit_duckduckgo.png)
+![Luakit duckduckgo search](http://downloads.yorickpeterse.com/images/luakit/luakit_duckduckgo.png)
