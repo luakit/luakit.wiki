@@ -8,7 +8,7 @@ Searching on Duckduckgo:
 
 Bookmarks:
 
-![Luakit bookmarks manager](http://downloads.yorickpeterse.com/images/luakit/luakit_bookmarks.png)
+![Luakit bookmarks manager](http://i.imgur.com/FS44luy.png)
 
 Downloads:
 
