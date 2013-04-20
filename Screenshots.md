@@ -9,3 +9,7 @@ Bookmarks:
 Searching on Duckduckgo:
 
 ![Luakit duckduckgo search](http://downloads.yorickpeterse.com/images/luakit/luakit_duckduckgo.png)
+
+Downloads:
+
+![Luakit download manager](http://i.imgur.com/3HV2Xed.png)
