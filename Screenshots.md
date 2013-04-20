@@ -1,6 +1,6 @@
 Luakit homepage:
 
-![Luakit homepage](http://downloads.yorickpeterse.com/images/luakit/luakit_website.png)
+![Luakit homepage](http://i.imgur.com/n7NxRAo.png)
 
 Searching on Duckduckgo:
 
