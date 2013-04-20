@@ -1,10 +1,10 @@
-Luakit homepage:
+Luakit homepage (with command-line):
 
 ![Luakit homepage](http://i.imgur.com/n7NxRAo.png)
 
-Searching on Duckduckgo:
+Follow mode on Duckduckgo:
 
-![Luakit duckduckgo search](http://downloads.yorickpeterse.com/images/luakit/luakit_duckduckgo.png)
+![Luakit follow mode](http://i.imgur.com/8BSJ1sI.png)
 
 History:
 
