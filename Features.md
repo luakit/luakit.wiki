@@ -1,4 +1,5 @@
 - Vim-like key bindings (h, j, gg, G, etc.)
+    - Most of them are pentadactyl compatible
 - Ex commands for nearly all functionality (:quit, :open www.foo.com, etc.)
 - Tab completion for all ex commands
 - Extensible using the lua programming language
