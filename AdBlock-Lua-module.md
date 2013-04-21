@@ -27,7 +27,7 @@ yourself.
 Downloading the file manually or cloning it from git, you put file adblock.lua in your ~/.config/luakit/ directory (or where your configuration files for luakit are being stored).
 
 ## Configuration
-This AdBlock module loads blocking and allowing rules from files `~/.local/luakit/adblock/*.txt` (normal mode) or (in simple mode) from `~/.local/luakit/easylist.txt` file. The only diffrerence is that if you want to use several files of rules (at least, to update the original `easylist.txt` and store your own rules in 'user-custom.txt'), you have to store them all in `~/.local/luakit/adblock/` directory.  
+This AdBlock module loads blocking and allowing rules from files `~/.local/luakit/adblock/*.txt` (normal mode) or (in simple mode) from `~/.local/luakit/easylist.txt` file. The only diffrerence is that if you want to use several files of rules (at least, to update the original `easylist.txt` and store your own rules in `user-custom.txt`), you have to store them all in `~/.local/luakit/adblock/` directory.  
 Once you've obtained and installed adblock.lua and any rules-containing standard AdBlock files (easylist.txt can be downloaded and installed by running adblock-update.sh script provided by the git repository above), you should (re-)start your luakit and (having installed adblock_chrome) visit `luakit://adblock/` internal information page for further configuration.
 
 ## Internal infopage
