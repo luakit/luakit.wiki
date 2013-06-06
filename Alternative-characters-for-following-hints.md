@@ -130,3 +130,15 @@ to "0123456789" you will see hints that start with zero.
 
 I think this should be pulled upstream. Should I make a fork of it in
 github, or a patch or something?
+
+### In last version
+In version 2012.09.13_p1 the way to change characters for following characters is the next. Open `follow.lua` and change function `numbers` at `label_styles`:
+
+     numbers = function ()
+           -- "0123456789" changed to "ghfjrudkslawoitybn"
+           return function (size) return charset("ghfjrudkslawoitybn", size) end
+       end,
+
+Should work.
+
+By the way, style of the link determines at `#luakit_follow_overlay .hint_overlay` and style of pop-up characters -- at `#luakit_follow_overlay .hint_label`.
