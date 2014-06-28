@@ -29,7 +29,7 @@ local mime = require "mime"
 local cutycapt_bin = "/usr/bin/CutyCapt" 
 local cutycapt_opt = "--min-width=1920 --min-height=1080" 
 local mogrify_bin  = "/usr/bin/mogrify" 
-local mogrify_opt  = "-extent 1920x1080 -size 240x180 -resize 240x180" 
+local mogrify_opt  = "-extent 1920x1080 -size 320x180 -resize 320x180" 
 local list_path = luakit.data_dir .. "/favs"
 local img_path = luakit.data_dir .. "/images"
 local page = "luakit://favs/"
@@ -44,7 +44,8 @@ local css = [==[
         a.fav {
             background: #e0e0e0;
             display:inline-block;
-            width: 280;
+            width: 340;
+            height:200;
             border: 1px solid black;
             border-radius: 5px;
             padding-top: 10px;
@@ -81,7 +82,7 @@ local html_template = [==[
 
 
 local fav_template = [==[
-    <a class="fav" href={url}><img src={thumb} width="240" height="180" border="0" />{title}</a>
+    <a class="fav" href={url}><img src={thumb} width="320" height="180" border="0" />{title}</a>
 ]==]
 
 
