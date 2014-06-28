@@ -100,7 +100,7 @@ local function favs()
 	local img_handle = io.open(thumb, "rb")
 	local b = "data:image/jpg;base64," .. mime.b64( img_handle:read( "*a" ) )
 	io.close( img_handle )
-        updated[#updated+1] = string.format("%s %s %s %s", url, b, refresh, title)
+        updated[#updated+1] = string.format("%s %s %s %s", url, thumb, refresh, title)
 
         local subs = {
             url   = url,
