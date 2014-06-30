@@ -9,28 +9,26 @@ status to simple numbers, i.e. some kind of bar instead of just xx%.
 
 In *window.lua*, the default progress visualization looks like this:  
 
-        update_progress = function (w, view, p)
-            if not view then view = w:get_current() end
-            if not p then p = view:get_prop("progress") end
+        update_progress = function (w)
+            local p = w.view.progress
             local loaded = w.sbar.l.loaded
-            if not view:loading() or p == 1 then
-                loaded:hide()
+            if not w.view:loading() or p == 1 then
+               loaded:hide()
             else
-                loaded:show()
-                local text = string.format("(%d%%)", p * 100)
-                if loaded.text ~= text then loaded.text = text end
+               loaded:show()
+               loaded.text = string.format("(%d%%)", p * 100)
             end
-        end,
+         end,
 
 to have some kind of progressbar, you have to make some changes, for
 example add the following to your *rc.lua* to override the default
 *update\_progress* window function:  
 
-    window.methods.update_progress = function (w, view, p)
-        if not view then view = w:get_current() end
-        if not p then p = view:get_prop("progress") end
+    window.methods.update_progress = function (w)
+        local p = w.view.progress
+        if not p then p = w.view:get_prop("progress") end
         local loaded = w.sbar.l.loaded
-        if not view:loading() or p == 1 then
+        if not w.view:loading() or p == 1 then
             loaded:hide()
         else
             loaded:show()
