@@ -7,13 +7,13 @@ To solve the problem of blocking unwanted content, you can use project [adblock.
 ## Installation
 
 Run the following command in your terminal:
-    `cd ~/.local/share/luakit/ && svn checkout http://adblock.googlecode.com/svn/trunk/ adblock-read-only`
+    `cd ~/.local/share/luakit/ && wget http://adblock.googlecode.com/svn/trunk/adblock.css`
 
 Open the `~/.config/luakit/globals.lua` in any text editor and find list "domain_props". Add the path to the css-file in the block with the "all" key, to apply it to all sites:
 
 ```lua
     ["all"] = {
         ...
-        ["user-stylesheet-uri"]     = "file://"..luakit.data_dir.."/adblock-read-only/adblock.css",
+        ["user-stylesheet-uri"]     = "file://"..luakit.data_dir.."/adblock.css",
     }, 
 ```
