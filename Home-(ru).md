@@ -10,14 +10,14 @@ _Пояснение: термин «браузерный фреймворк» о
 
 ## Вопросы по настройке
 
-Начните работу с luakit, прочитав общие советы в разделе [Настройка](Configuration (ru\)).
+Начните работу с luakit, прочитав общие советы в разделе [Настройка](Configuration (ru)).
 
 - [Adblock (средствами CSS)](Adblock)
-- [AdBlock (средствами Lua)](AdBlockLua module (ru\))
+- [AdBlock (средствами Lua)](AdBlockLua module (ru))
 - [Разметка режима follow другими наборами символов](Alternative characters for following hints)
-- [Ководство для Новичка](Beginner Guide (ru\))
+- [Руководство для Новичка](Beginner Guide (ru))
 - [Посмотр истории](Browsing history)
-- [Настройка](Configuration (ru\))
+- [Настройка](Configuration (ru))
 - [Обработка дополнительных схем (URI Scheme)](Custom SchemeHandlers)
 - [Интеграция с Emacs](Emacs Integration)
 - [Использование внешнего редактора](External editor)
@@ -31,6 +31,7 @@ _Пояснение: термин «браузерный фреймворк» о
 - [Закладки быстрого доступа](Quickmarks)
 - [Отображение прокрутки в заголовке окна](Scroll indicator in window title)
 - [Работа с выделениями](Selections)
+- [Вертикальные вкладки](Vertical tabs)
 
 ## Собственные JavaScript-врезки (a.k.a. userscripts)
 
