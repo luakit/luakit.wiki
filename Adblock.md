@@ -3,7 +3,6 @@ To solve the problem of blocking unwanted content, you can use project [adblock.
 ## Requirements
 
 [Subversion](http://subversion.apache.org/) (optionally)
-Important! Before use, read [this](http://luakit.org/issues/137)
 
 ## Installation
 
