@@ -27,7 +27,7 @@ _Пояснение: термин «браузерный фреймворк» о
 - [Внешний плейер для воспроизведения видео](Play embedded video in external player)
 - [Индикатор загрузки](Progress indicator)
 - [Работа с прокси](Proxy manager)
-- [Ководство по быстрому запуску](Quick Start Guide)
+- [Руководство по быстрому запуску](Quick Start Guide)
 - [Закладки быстрого доступа](Quickmarks)
 - [Отображение прокрутки в заголовке окна](Scroll indicator in window title)
 - [Работа с выделениями](Selections)
