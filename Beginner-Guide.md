@@ -126,6 +126,7 @@ similar to Chrome's 'internal' pages, eg: chrome://bookmarks .
     :bookmarks   luakit://bookmarks
     :history     luakit://history
     :downloads   luakit://downloads
+    :adblock     luakit://adblock
 
 currently these are also available as chrome:// url's,  
 though I believe that's deprecated.
