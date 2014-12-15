@@ -9,7 +9,8 @@ You can also change the style of the hints at `#luakit_follow_overlay .hint_over
 
 
 ***
-This is probably better done in rc.lua with these 2 lines
+This is probably better done in `rc.lua` with these 2 lines
 
-local s = follow.label_styles
-follow.label_maker = s.sort(s.reverse(s.charset("asdfghjkl;")))
+
+    local s = follow.label_styles
+    follow.label_maker = s.sort(s.reverse(s.charset("asdfghjkl;")))
