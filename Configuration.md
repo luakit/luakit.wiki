@@ -1,4 +1,4 @@
-[Русскоязычная версия](Configuration (ru\))
+[In Russian: Русскоязычная версия](Configuration-%28ru%29)
 
 luakit's configuration is spread across several files loaded from several
 different directories.
