@@ -28,3 +28,9 @@ luakit.selection.primary = nil
 luakit.selection.secondary = nil
 luakit.selection.clipboard = nil
 ```
+
+## Adding Control-C as copy
+Note that it is already taken by "Stop loading the current tab". (personally, renamed it Control-s)
+
+    key({"Control"}, "c", "Copy (as-in control-c control-v)",
+        function (w) luakit.selection.clipboard = luakit.selection.primary end),
