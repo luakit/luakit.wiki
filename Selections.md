@@ -30,7 +30,7 @@ luakit.selection.clipboard = nil
 ```
 
 ## Adding Control-C as copy
-Note that it is already taken by "Stop loading the current tab". (personally, renamed it Control-s)
+Add this to `~/.config/luakit/binds.lua`, to the `add_binds("normal", {`, of course. Note that it is already taken by "Stop loading the current tab". (personally, renamed it Control-s)
 
     key({"Control"}, "c", "Copy (as-in control-c control-v)",
         function (w) luakit.selection.clipboard = luakit.selection.primary end),
