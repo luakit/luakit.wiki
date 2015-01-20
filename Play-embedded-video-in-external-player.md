@@ -8,6 +8,7 @@ Add the following bind to config/binds.lua:
         if uri then
             luakit.spawn(string.format("urxvt -e cclive --stream best --filename-format '%%t.%%s' "
                 .. "--output-dir %q --exec='mplayer \"%%f\"' %q", os.getenv("HOME") .."/downloads", uri))
+            -- Alternatively, use mpv.
             -- luakit.spawn(string.format("mpv --geometry=1366x768 %s", uri))
         end 
     end),
