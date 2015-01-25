@@ -3,7 +3,7 @@
 
 Luakit is a web browser primarily targeted at power users, developers and any people with too much time on their hands who want to have fine-grained control over their web browsers behaviour and interface.
 
-To get started go to [the beginners guide](Beginner-Guide), or simply start it up, and type `:help` to figure out controls.
+To get started go to [the beginners guide](Beginner-Guide), or simply install the browser, type `:help` to figure out controls, and play with it.
 
 ### Frequently Asked Questions
 
