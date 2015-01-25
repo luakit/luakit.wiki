@@ -1,9 +1,11 @@
 [Русскоязычная версия](wiki/Home-(ru))
 # Luakit Community Wiki
 
-Here you will find tips and information on the luakit Lua API to make your configuration and development easier.
+Luakit is a web browser primarily targeted at power users, developers and any people with too much time on their hands who want to have fine-grained control over their web browsers behaviour and interface.
 
-## Frequently Asked Questions
+To get started go to [the beginners guide](Beginner-Guide), or simply start it up, and type `:help` to figure out controls.
+
+### Frequently Asked Questions
 
 Please check the [Frequently Asked Questions](https://github.com/mason-larobina/luakit/wiki/Frequently-Asked-Questions) page before asking for help via the mailing list or IRC channel.
 
