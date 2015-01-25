@@ -19,6 +19,9 @@ If you've used browsers like vimperator, or vimium, you'll find yourself
 right at home; most if not all luakit actions are available via keyboard
 commands.
 
+Typing `:help` is a useful command to explore the current (key)bindings.
+Also shows the code involved, and where that is.
+
 ### Go to a URL[¶](#Go-to-a-URL)
 
 Type `:open` followed by a space and the URL to navigate to, e.g:
