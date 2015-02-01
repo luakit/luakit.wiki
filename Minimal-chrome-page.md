@@ -1,4 +1,4 @@
-Chrome page to maybe get you started.
+Chrome page to maybe get you started. It lists requests and keeps count on chrome loads.
 
    
     local requests = {}
