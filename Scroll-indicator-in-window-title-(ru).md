@@ -8,7 +8,7 @@
 ```lua
     scroll:show()
     
-    local title = w.view:get_property("title")
+    local title = w.view.title
     local uri = w.view.uri
     w.win.title = w.sbar.r.scroll.text .. " - " .. (title or "luakit") .. " - " .. (uri or "about:blank")
 ```
