@@ -32,19 +32,19 @@ If you like to see the url of a link when you have your mouse on, you can make t
 
 ```lua
     link_hover_display = function (view, w)
-        view:add_signal("link-hover", function (v, link)
-            if w:is_current(v) and link then
-                w:update_uri(v, nil, link)
-            end
-            w.sbar.ebox:show()
-            w.sbar.hidden = false
-        end)
-        view:add_signal("link-unhover", function (v)
-            if w:is_current(v) then
-                w:update_uri(v)
-            end
-            w.sbar.ebox:hide()
-            w.sbar.hidden = true
-        end)
-    end,
+	   view:add_signal("link-hover", function (v, link)
+						  if w.view == v and link then
+							 w:update_uri(link)
+						  end
+						  w.sbar.ebox:show()
+						  w.sbar.hidden = false
+	   end)
+	   view:add_signal("link-unhover", function (v)
+						  if w.view == v then
+							 w:update_uri()
+						  end
+						  w.sbar.ebox:hide()
+						  w.sbar.hidden = true
+	   end)
+	end,
 ```
