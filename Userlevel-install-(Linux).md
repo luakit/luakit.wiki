@@ -4,7 +4,7 @@ First go to where you downloaded luakit too, there, `make`.
 
 `mkdir ~/.bin`, and in `~/.bashrc` add `export PATH=/home/$USER/.bin:$PATH` then `ln -s <luakit directory>/luakit` in `~/.bin`, now it should see that directory.
 
-I found that the directory is run from matters.. Which can be annoying, `package.path` and `capi.luakit.install_path` seem to fix it.
+I found that the directory is run from matters.. Which can be annoying, `package.path` and `capi.luakit.install_path` seem to fix it. In `config/rc.lua`:
 
     capi = { luakit=luakit }
     
