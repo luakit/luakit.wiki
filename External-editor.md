@@ -90,6 +90,7 @@ key({"Control"},  "e",       function (w)
   f = io.open(n, "r")
   s = f:read("*all")
   f:close()
+  os.remove(n)
   -- Strip the string
   s = s:gsub("^%s*(.-)%s*$", "%1")
   -- Escape it but remove the quotes
