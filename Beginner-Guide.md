@@ -1,3 +1,7 @@
+***
+# **_This guide is currently out of date! (Issue #372)_**
+***
+
 [In russian: Русскоязычная версия](Beginner-Guide-%28ru%29)
 Beginner Guide[¶](#Beginner-Guide)
 ==================================
