@@ -1,1 +1,0 @@
-See the [`README`](https://github.com/mason-larobina/luakit/blob/develop/README.md#installing) file for now.
