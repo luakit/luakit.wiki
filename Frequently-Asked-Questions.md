@@ -58,6 +58,61 @@ key({"Control"}, "c", "Copy (as-in control-c control-v)",
 	function (w) luakit.selection.clipboard = luakit.selection.primary end),
 ```
 
+### How do I open certain schemes in other applications?
+
+To open particular schemes in other applications, use the
+`navigation-request` webview signal. The generic boilerplate for
+attaching to this signal is shown here:
+
+```lua
+webview.add_signal("init", function (view)
+    view:add_signal("navigation-request", function (v, uri)
+		--- Check URI and open program here
+    end)
+end)
+```
+Replace the inner comment with code that checks the URI and, if it
+matches the right scheme, opens your external program. If it matches, it
+is important to return `false` from the signal handler: this prevents
+luakit from navigating to the link while your program opens.
+
+Here are some examples:
+
+#### Opening `mailto:` links using GMail
+
+```lua
+if string.match(string.lower(uri), "^mailto:") then
+	local mailto = "https://mail.google.com/mail/?extsrc=mailto&url=%s"
+	w:new_tab(string.format(mailto, uri))
+	return false
+end
+```
+#### Opening `mailto:` links using Mutt in `urxvt`
+
+```lua
+if string.match(string.lower(uri), "^mailto:") then
+	luakit.spawn(string.format("%s %q", "urxvt -title mutt -e mutt", uri))
+	return false
+end
+```
+
+#### Opening `magnet:` links with Deluge
+
+```lua
+if string.match(string.lower(uri), "^magnet:") then
+	luakit.spawn(string.format("%s %q", "deluge-gtk", uri))
+	return false
+end
+```
+#### Opening `magnet:` links with rTorrent
+
+```lua
+if string.match(string.lower(uri), "^magnet:") then
+	luakit.spawn(string.format("%s %q", "mktor", uri))
+	return false
+end
+```
+
 ## Styling
 
 A number of page styling tweaks can be made by adding additional page initialization functions. These are placed in the `rc.lua` file. They must be after `require "webview"`, but before the block where the window or tab creation call is made. This happens near the end of the file, right after the comment `End user script loading`. This means that you *cannot* just add these functions to the end of the file, if you do so they will not be executed.
