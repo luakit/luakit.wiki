@@ -1,1 +1,0 @@
-From [Rsget](Rsget) to http://rsget.pl/#/tools/userscript/ (http://rsget.pl gone?)
