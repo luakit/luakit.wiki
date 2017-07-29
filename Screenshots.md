@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 Luakit homepage (with command-line):
 
 ![Luakit homepage](http://i.imgur.com/n7NxRAo.png)

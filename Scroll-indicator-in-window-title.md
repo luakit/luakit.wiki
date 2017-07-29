@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [Русскоязычная версия](Scroll indicator in Window Title (ru\))
 # Scroll Indicator in Window Title
 

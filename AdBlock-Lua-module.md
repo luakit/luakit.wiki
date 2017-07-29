@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [Russian: Русскоязычная версия](AdBlock-Lua-module-%28ru%29)
 ## Overview
 AdBlock module has been taken from [quigybo](https://github.com/quigybo/luakit/) into a dedicated repository: [AdBlock for Luakit](https://github.com/Plaque-fcc/luakit-adblock/). Also available in [luakit-plugins](https://github.com/mason-larobina/luakit-plugins/) set.  

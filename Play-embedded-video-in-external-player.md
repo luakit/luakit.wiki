@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 # Play Embedded Video in External Player
 
 Add the following bind to config/binds.lua:

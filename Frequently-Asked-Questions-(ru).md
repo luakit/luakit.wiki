@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [English version](Frequently Asked Questions)
 ## Загрузки
 

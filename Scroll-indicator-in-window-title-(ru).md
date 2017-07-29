@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [English version](Scroll indicator in window title)
 # Индикатор прокрутки в заголовке окна
 

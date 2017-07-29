@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [English version](Beginner Guide)
 Ководство для Начинающего[¶](#Beginner-Guide)
 ==================================

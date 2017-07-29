@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 (shameless plug)I use my [paged_chrome](https://github.com/o-jasper/o-jasper-luakit-stuff/tree/master/paged_chrome) thing that provides for templating, binding javascript to lua, and organizing assets. (although chrome pages are at the moment not like a server; it only makes the data upon *view*.)
 
 Chrome page to maybe get you started. It lists requests and keeps count on chrome loads.

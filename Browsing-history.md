@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 ## Logging
 
 This now handled by luakit out of the box.

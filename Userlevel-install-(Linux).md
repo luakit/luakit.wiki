@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 Handy for i.e. dogfooding. This page is possibly superfluous for those to whom this is obvious.
 
 First go to where you downloaded luakit too, there, `make`.

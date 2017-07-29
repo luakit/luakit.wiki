@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 ## Luakit as the default browser in Emacs
 
 To use luakit as the default browser when following Web links, just customize `browse-url-browser-function` to use `browse-url-generic`. Set `browse-url-generic-program` to `luakit`.

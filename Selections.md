@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 ## Description
 
 Variables that represent the different X window clipboards. There are 3 forms:

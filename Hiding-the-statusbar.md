@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 # Hiding the Statusbar
 
 The status bar is great, but most of the time it just takes up space. So first of all, here is a simple bind to toggle its 

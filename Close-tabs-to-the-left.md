@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 By default, "D" quits luakit without saving the session. You can replace this with a different feature - closing the current tab (or a count of tabs) going to the left - with the following changes to binds.lua:
 
 Find and comment out the following:

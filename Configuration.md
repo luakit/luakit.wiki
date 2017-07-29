@@ -1,3 +1,7 @@
+***
+# **_This wiki is currently out of date! (Issue #372)_**
+***
+
 [In Russian: Русскоязычная версия](Configuration-%28ru%29)
 
 luakit's configuration is spread across several files loaded from several
