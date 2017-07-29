@@ -47,6 +47,17 @@ webview.init_funcs.window_decision = function (view, w)
 end
 ```
 
+### How do I copy text with Control-C?
+
+Add this to `~/.config/luakit/binds.lua`, to the `add_binds("normal", {` section.
+Note that `Ctrl-C` is already bound to "Stop loading the current tab";
+you will need to remove or re-bind that.
+
+```lua
+key({"Control"}, "c", "Copy (as-in control-c control-v)",
+	function (w) luakit.selection.clipboard = luakit.selection.primary end),
+```
+
 ## Styling
 
 A number of page styling tweaks can be made by adding additional page initialization functions. These are placed in the `rc.lua` file. They must be after `require "webview"`, but before the block where the window or tab creation call is made. This happens near the end of the file, right after the comment `End user script loading`. This means that you *cannot* just add these functions to the end of the file, if you do so they will not be executed.
