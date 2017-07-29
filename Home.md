@@ -36,4 +36,3 @@ If you are new to luakit, start by reading the general hints on [Configuration](
 - [Quickmarks](wiki/Quickmarks)
 - [Scroll indicator in window title](wiki/Scroll-indicator-in-window-title)
 - [Selections](wiki/Selections)
-- [Vertical tabs](wiki/Vertical-tabs)
