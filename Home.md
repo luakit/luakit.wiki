@@ -37,8 +37,3 @@ If you are new to luakit, start by reading the general hints on [Configuration](
 - [Scroll indicator in window title](wiki/Scroll-indicator-in-window-title)
 - [Selections](wiki/Selections)
 - [Vertical tabs](wiki/Vertical-tabs)
-
-## Custom JavaScripts (a.k.a. userscripts)
-
-- [Userscripts](https://github.com/mason-larobina/luakit/wiki/Userscripts)
-- Some JavaScript luakit extensions: [Scripts](https://github.com/mason-larobina/luakit/wiki/Scripts)

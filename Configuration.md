@@ -76,4 +76,4 @@ important ones:
     tab
 -   **taborder.lua** orders your tabs more nicely
 -   **undoclose.lua** lets you reopen closed tabs
--   **userscripts.lua** adds support for [Userscripts](Userscripts)
+-   **userscripts.lua** adds support for Userscripts
