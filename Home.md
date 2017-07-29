@@ -17,8 +17,6 @@ Please check the [Frequently Asked Questions](https://github.com/mason-larobina/
 
 If you are new to luakit, start by reading the general hints on [Configuration](https://github.com/mason-larobina/luakit/wiki/Configuration).
 
-- [Adblock (using CSS)](wiki/Adblock)
-- [AdBlock (in Lua)](wiki/AdBlock-Lua-module)
 - [Alternative characters for following hints](wiki/Alternative-characters-for-following-hints)
 - [Beginner Guide](wiki/Beginner-Guide)
 - [Browsing history](wiki/Browsing-history)

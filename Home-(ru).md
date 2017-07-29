@@ -16,8 +16,6 @@ _Пояснение: термин «браузерный фреймворк» о
 
 Начните работу с luakit, прочитав общие советы в разделе [Настройка](Configuration (ru)).
 
-- [Adblock (средствами CSS)](Adblock)
-- [AdBlock (средствами Lua)](AdBlockLua module (ru))
 - [Разметка режима follow другими наборами символов](Alternative characters for following hints)
 - [Руководство для Новичка](Beginner Guide (ru))
 - [Посмотр истории](Browsing history)
