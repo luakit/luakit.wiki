@@ -21,3 +21,8 @@ cd ~/luakit
 dpkg -i build/luakit2_x.y_amd64.deb
 ```
 where `x.y` is the version number.
+
+# Launch `luakit`
+```
+luakit
+```
