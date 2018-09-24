@@ -21,7 +21,8 @@ gbp buildpackage -us -uc
 # Install new package
 ```
 cd ~/luakit
-dpkg -i build/luakit2_x.y_amd64.deb
+dpkg -i build/luakit_2:x.y_amd64.deb
+apt install -f
 ```
 where `x.y` is the version number.
 
