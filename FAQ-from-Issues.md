@@ -1,4 +1,13 @@
 ## Interesting Bits form Issues
+(~collected by @c0dev0id, beat me if something is wrong 👍)
+
+* Q: I upgraded luakit and nothing works!
+
+  Luakit made a big jump from the 2012 version to the 2017 version. The configuration is not compatible in large parts. It's best to backup existing configuration and match it up with the new default configuration files.
+
+  Another incompatible jump in terms of configuration might happen from the 2017 version to luakit 2.0 (not released yet).
+
+  The git-head version is pretty stable most of the time and closest to the configuration that can be expected with version 2.0. 
 
 * Q: The WebKitWebprocess spikes to 100% and stays there for a long time.
 
