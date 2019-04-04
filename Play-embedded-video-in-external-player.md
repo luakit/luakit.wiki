@@ -1,26 +1,35 @@
-***
-# **_This wiki is currently out of date! (Issue #372)_**
-***
-
 # Play Embedded Video in External Player
 
-Add the following bind to config/binds.lua:
+The following snippet (which you can add to `userconf.lua`) shows an example binding to launch [mpv](https://mpv.io/) to find a video via [youtube-dl](https://ytdl-org.github.io/youtube-dl/index.html), then watch it:
 
-    key({}, "v", function (w) 
-        local view = w.view
-        local uri = view.hovered_uri or view.uri
-        if uri then
-            luakit.spawn(string.format("urxvt -e cclive --stream best --filename-format '%%t.%%s' "
-                .. "--output-dir %q --exec='mplayer \"%%f\"' %q", os.getenv("HOME") .."/downloads", uri))
-            -- Alternatively, use mpv.
-            -- luakit.spawn(string.format("mpv --geometry=1366x768 %s", uri))
-        end 
-    end),
+```
+local modes = require("modes")
+local video_cmd_fmt = "mpv --ytdl '%s'"
+modes.add_binds("ex-follow", {
+  { "m", "Hint all links and open the video behind that link externally with MPV.",
+      function (w)
+          w:set_mode("follow", {
+              prompt = "open with MPV", selector = "uri", evaluator = "uri",
+              func = function (uri)
+                  assert(type(uri) == "string")
+                  luakit.spawn(string.format(video_cmd_fmt, uri))
+                  w:notify("Launched MPV")
+              end
+          })
+      end },
+  { "M", "Open the video on the current page externally with MPV.",
+      function (w)
+        local uri = string.gsub(w.view.uri or "", " ", "%%20")
+        luakit.spawn(string.format(video_cmd_fmt, uri))
+        w:notify("Launched MPV")
+      end },
+})
+```
 
-This assumes you are using urxvt as a terminal, cclive to download videos and mplayer to play them, but should be pretty easy to adjust for other tools. 
+This binding will map <kbd>;m</kbd> show link hints, then play the video at the selected hint with MPV, and it will map <kbd>;M</kbd> to play the video on the current page with MPV. You will need `mpv` and `youtube-dl` installed.
 
-Hold your mouse over a youtube link and press 'v' to open a new terminal which shows the download progressing. It will try to download the video in best available quality and save the file to your $HOME/downloads directory. When download is complete it will close the terminal and start playing the video.
+If you'd prefer to use [Celluloid](https://celluloid-player.github.io/) (formerly GNOME-MPV), replace the `video_cmd_fmt` string with this:
 
-One of the benefits of using cclive is that once the video is downloaded, pressing 'v' again will simply play the movie, without downloading it again.
-
-The commented-out part uses `mpv`, an advantage there is that it uses the actual stream, showing the video immediately. `--fullscreen` should make it fullscreen, you might want to change the geometry.(i couldnt find a `--maximize`)
+```
+local video_cmd_fmt = "gnome-mpv --mpv-options='--ytdl' '%s'"
+```
